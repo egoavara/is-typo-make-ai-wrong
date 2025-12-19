@@ -40,7 +40,9 @@ output.json
 results/
 *.png
 
-!statics/*
+# But keep statics folder
+!statics/
+!statics/*.png
 
 # Data files (optional, uncomment if needed)
 # data/
