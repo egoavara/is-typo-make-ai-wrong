@@ -40,5 +40,7 @@ output.json
 results/
 *.png
 
+!statics/*
+
 # Data files (optional, uncomment if needed)
 # data/
