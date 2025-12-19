@@ -1,0 +1,42 @@
+[project]
+name = "is-typo-make-ai-wrong"
+version = "0.1.0"
+description = "AI 모델에서 한글 프롬프트의 오타가 코드 생성 품질에 미치는 영향 측정 실험"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "anthropic>=0.40.0",
+    "google-genai>=1.0.0",
+    "datasets>=3.0.0",
+    "pandas>=2.0.0",
+    "jamo>=0.4.1",
+    "tqdm>=4.60.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "matplotlib>=3.8.0",
+    "plotly>=5.18.0",
+    "ipywidgets>=8.0.0",
+    "anywidget>=0.9.0",
+    "ipykernel>=6.29.0",
+    "nbformat>=5.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
